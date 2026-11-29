@@ -13,7 +13,7 @@ _Software Engineering Student @ PUCPR_
 
 ---
 
-### 👨‍💻 Sobre Mim | About Me
+###  Sobre Mim | About Me
 
 🇧🇷 Estudante de **Engenharia de Software na PUCPR** (finalizando o 2º período), com foco em arquitetura de sistemas, soluções conectadas (IoT) e desenvolvimento de software. Atualmente direciono meus estudos para a construção de **softwares robustos e sistemas embarcados** utilizando **Java** e **C**, além de possuir base prática em desenvolvimento Web e banco de dados.
 
@@ -55,7 +55,7 @@ _Software Engineering Student @ PUCPR_
 <table>
   <tr>
     <td width="100%">
-      <h4>🌱 <a href="https://github.com/andrevieira-m/AgroSoloIoT">AgroSoloIoT</a></h4>
+      <h4> <a href="https://github.com/andrevieira-m/AgroSoloIoT">AgroSoloIoT</a></h4>
       <p>
         🇧🇷 Solução conectada voltada ao monitoramento e análise de solo utilizando conceitos de Internet das Coisas (IoT) e integração entre sensores e software.<br>
         🇺🇸 Connected solution designed for soil monitoring and analysis leveraging Internet of Things (IoT) concepts and sensor-to-software integration.
@@ -66,8 +66,6 @@ _Software Engineering Student @ PUCPR_
     </td>
   </tr>
 </table>
-
-> 💡 _Novos projetos focados em Java, C e sistemas embarcados em desenvolvimento! / New projects focused on Java, C, and embedded systems currently in development!_
 
 ---
 
