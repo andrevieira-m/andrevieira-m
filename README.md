@@ -15,9 +15,9 @@ _Software Engineering Student @ PUCPR_
 
 ###  Sobre Mim | About Me
 
-🇧🇷 Estudante de **Engenharia de Software na PUCPR** (finalizando o 2º período), com foco em arquitetura de sistemas e desenvolvimento de software. Atualmente direciono meus estudos para  **sistemas embarcados**, linguagens **Java** e **C**, além de possuir base prática em desenvolvimento Web e banco de dados.
+🇧🇷 Estudante de **Engenharia de Software na PUCPR** (finalizando o 2º período), com foco em arquitetura de sistemas e desenvolvimento de software. Atualmente direciono meus estudos para  **sistemas embarcados**,**cloud computing**, linguagens **Java** e **C**, além de possuir base prática em desenvolvimento Web e banco de dados.
 
-🇺🇸 **Software Engineering student at PUCPR** (completing the 2nd semester), focused on systems architecture and software development. Currently directing my studies toward **embedded systems**, **Java** and **C** languages, alongside a practical foundation in Web development and databases.
+🇺🇸 **Software Engineering student at PUCPR** (completing the 2nd semester), focused on systems architecture and software development. Currently directing my studies toward **embedded systems**,**cloud computing**, **Java** and **C** languages, alongside a practical foundation in Web development and databases.
 
 - **Formação / Education:** Engenharia de Software — PUCPR _(2º Período / 2nd Semester)_
 - **Foco Atual / Current Focus:** Sistemas Embarcados, Arquitetura de Software & Backend (`C`, `Java`, `Python`)
